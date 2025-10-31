@@ -41,7 +41,7 @@ I’ll update this every week with what I learn and build.
 
 ## 🔗 Connect with Me
 - 🌐 [LinkedIn](https://www.linkedin.com/in/imad-au-hossain/)  
-- 💻 [GitHub](https://github.com/yourusername)  
+- 💻 [GitHub](https://github.com/imad24au)  
 
 ---
 
